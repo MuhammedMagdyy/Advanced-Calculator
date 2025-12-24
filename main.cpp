@@ -26,7 +26,7 @@ int main() {
         cin >> x >> op >> y;
         if (op == '+')
             z += x + y;
-        else if (op == '-')
+        else if (op == '-') //Мій доданий коментар
             z += x - y;
         else if (op == '*')
             z += x * y;
